@@ -1,0 +1,23 @@
+# Python-generated files
+# Secrets — NEVER commit these
+.env
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+
+# LangChain / ML artifacts
+*.gguf
+*.bin
+vectorstore/
+
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
